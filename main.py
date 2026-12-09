@@ -4,7 +4,7 @@ import plotly.express as px
 import pandas as pd
 col1, col2 = st.columns(2)
 
-LAST_UPDATE = "2026-12-08 23:14:33 UTC"
+LAST_UPDATE = "2026-12-09 10:12:23 UTC"
 
 with col1: 
     st.write("# Welcome to PaleoIgnition!")
